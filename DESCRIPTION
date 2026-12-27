@@ -1,0 +1,28 @@
+Package: UAEopenCepApp
+Title: Shiny Platform for the Analysis of Trade Agreements
+Version: 1.0.2
+Authors@R: c(
+    person("Ibrahim", "Niankara", email = "Ibrahim.niankara@aau.ac.ae", role = c("aut", "cre", "cph")),
+    person("BRASS Digital Lab", role = "fnd",
+           comment = "LLC registered in Burkina Faso, RCCM BF-OUA-01-2026-B13-02466"))
+Description: A 'Shiny' platform for ministries and research teams that study
+    trade agreements with the dynamic models of 'UAEopenCepa'. Users sign in,
+    build scenarios from tariff cuts, lower trade costs and investment measures,
+    run them in the background, compare the results, and make reports in Word,
+    PowerPoint, Excel and PDF. Scenarios are kept in projects with members and
+    roles, in a local file or a 'PostgreSQL' database. An example platform with
+    invented data shows every screen without other data.
+Remotes: brassbe1982/UAEopenCepa
+License: GPL-3
+URL: https://github.com/brassbe1982/UAEopenCepApp
+BugReports: https://github.com/brassbe1982/UAEopenCepApp/issues
+Encoding: UTF-8
+Language: en-GB
+Depends: R (>= 4.1.0)
+Imports: bslib, callr, DBI, DT, flextable, ggplot2 (>= 3.4.0), htmltools,
+    officer, plotly, processx, ps, RSQLite, shiny, sodium, stats,
+    UAEopenCepa (>= 1.0.2), utils, writexl
+Suggests: RPostgres, rstudioapi, testthat (>= 3.0.0), withr
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1

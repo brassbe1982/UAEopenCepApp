@@ -1,0 +1,7 @@
+bibentry("Manual",
+  title = "UAEopenCepApp: Shiny Platform for the Analysis of Trade Agreements",
+  author = person("Ibrahim", "Niankara"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  header = "To cite the package in publications, use:",
+  footer = "Cite the package UAEopenCepa and the model that you used, too.")

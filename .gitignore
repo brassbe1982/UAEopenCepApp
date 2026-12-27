@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+*.Rcheck
+*.tar.gz
+!.github/*.tar.gz
+docs/
+
+# GTAP data, accounts and platform folders never belong here
+*.har
+*.sqlite*
+platform/
+*.rds
