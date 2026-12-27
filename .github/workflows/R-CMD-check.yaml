@@ -32,13 +32,6 @@ jobs:
           r-version: ${{ matrix.config.r }}
           http-user-agent: ${{ matrix.config.http-user-agent }}
           use-public-rspm: true
-      # While UAEopenCepa is private, GitHub cannot install it from its repository. This step takes the
-      # copy in .github instead. Remove the step and the copy when UAEopenCepa is public.
-      - name: Use the copy of UAEopenCepa
-        run: |
-          sed -i.bak 's#^Remotes:.*#Remotes: local::.github/UAEopenCepa_1.0.2.tar.gz#' DESCRIPTION
-          rm DESCRIPTION.bak
-        shell: bash
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
           extra-packages: any::rcmdcheck
