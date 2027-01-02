@@ -1,8 +1,24 @@
 # UAEopenCepApp
 
-A web platform for ministries and research teams that study trade agreements. Users sign in, build a
-scenario, run it in the background, compare results and download a report. The models are in
-[UAEopenCepa](https://github.com/brassbe1982/UAEopenCepa).
+What would a trade agreement change, for whom, and how sure can we be? UAEopenCepApp is a web platform, built
+with Shiny, that lets ministries and research teams answer these questions without writing code. The models behind
+it are in [UAEopenCepa](https://github.com/brassbe1982/UAEopenCepa), which simulates trade agreements year by year
+with dynamic general equilibrium models of world trade, solved entirely in R.
+
+![The Results screen for an agreement between two invented countries](https://raw.githubusercontent.com/brassbe1982/UAEopenCepApp/main/.github/images/results.png)
+
+*The Results screen, with the invented economy that comes with the package.*
+
+* **Build scenarios on screen.** Combine tariff cuts, lower trade costs and investment measures, and choose the years.
+* **Three models.** GETAB-D comes with UAEopenCepa. GTAP-RD and GDyn run from your own copy of GTAP's files.
+* **Results for decisions.** See GDP, GDP per person, income of nationals, trade, investment and jobs by sector, and
+  compare agreements side by side.
+* **Doubt is part of the result.** With GETAB-D, results can be shown with weaker and stronger responses.
+* **Reports in four formats.** Download Word, PowerPoint, Excel or PDF.
+* **Made for teams.** Users sign in, runs continue in the background, and projects have members and roles.
+
+It was made for the agreements of the United Arab Emirates. Any other country can be the one under study. Tutorials and
+help are on the [website of UAEopenCepa](https://brassbe1982.github.io/UAEopenCepa/).
 
 ## Install
 
@@ -40,6 +56,11 @@ and `model/getab-d/`. Never put this folder in a public repository.
 | `CEPA_GITHUB` | The address behind the GitHub link |
 | `CEPA_BROWSER` | The Chrome or Edge program that makes PDF reports |
 
+## What to know before you use results
+
+* GETAB-D is new and has not been reviewed by others. Its results depend on uncertain responses, so report the range with them.
+* More migrant workers can raise GDP while GDP per person falls. Report GDP, GDP per person and the income of nationals together.
+
 ## Related publications by the author
 
 Background to the package. For the models, cite the sources that the reports name.
@@ -55,4 +76,4 @@ Background to the package. For the models, cite the sources that the reports nam
 
 ## Licence
 
-GPL-3. Written by Ibrahim Niankara, funded by BRASS Digital Lab.
+GPL-3. Written by Ibrahim Niankara, funded by BRASS Digital Lab. See `citation("UAEopenCepApp")`.
