@@ -1,3 +1,7 @@
+# UAEopenCepApp 1.0.3
+
+* The charts no longer give warnings with the newest versions of plotly and jsonlite.
+
 # UAEopenCepApp 1.0.2
 
 * 'About' in the user menu shows the versions, the licence, and related publications with DOI links.
