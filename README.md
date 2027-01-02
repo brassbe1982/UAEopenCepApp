@@ -10,7 +10,9 @@ with dynamic general equilibrium models of world trade, solved entirely in R.
 *The Results screen, with the invented economy that comes with the package.*
 
 * **Build scenarios on screen.** Combine tariff cuts, lower trade costs and investment measures, and choose the years.
-* **Three models.** GETAB-D comes with UAEopenCepa. GTAP-RD and GDyn run from your own copy of GTAP's files.
+* **Three models.** GETAB-D comes with UAEopenCepa. It contains GTAP-RD and GDyn as special cases, and adds foreign
+  investment by country pair, migrant workers who respond to wages and send money home, and state-held foreign assets.
+  GTAP-RD and GDyn themselves run from your own copy of GTAP's files.
 * **Results for decisions.** See GDP, GDP per person, income of nationals, trade, investment and jobs by sector, and
   compare agreements side by side.
 * **Doubt is part of the result.** With GETAB-D, results can be shown with weaker and stronger responses.
@@ -58,6 +60,7 @@ and `model/getab-d/`. Never put this folder in a public repository.
 
 ## What to know before you use results
 
+* The models compare policies. They do not forecast.
 * GETAB-D is new and has not been reviewed by others. Its results depend on uncertain responses, so report the range with them.
 * More migrant workers can raise GDP while GDP per person falls. Report GDP, GDP per person and the income of nationals together.
 
